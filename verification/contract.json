@@ -1,0 +1,8 @@
+{
+  "scope": "读取项目自定义的两列 TSV 锁记录，名称和完整 40 位 Git SHA，最多 256 项。非 K 编译器内置格式，不联网。",
+  "domain": "0 到 42 位摘要与非十六进制变异，失败保留原始锁表。",
+  "mutant": [
+    "        if !ok || key.len == 0 || key.len > 63 || sha.len != 40 || lookup(tmp, key) >= 0 || tmp.n == 256 { return false; }",
+    "        if !ok || key.len == 0 || key.len > 63 || sha.len != 39 || lookup(tmp, key) >= 0 || tmp.n == 256 { return false; }"
+  ]
+}
