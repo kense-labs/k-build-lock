@@ -1,6 +1,6 @@
 package {
     name = "build_lock"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0883 K 依赖锁文件 (开发与运维 / 构建与包管理)"
